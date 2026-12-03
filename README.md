@@ -1,11 +1,18 @@
 # 🌸 Hey, I'm Harshika Kasturi!
 
-\<h3 align="center">ECE Undergraduate | AI/ML Enthusiast | Embedded Systems & Research\</h3>
+<h3 align="center">
+  <span style="color: #F48FB1;">
+    Exploring AI & Emerging Technologies 🌸
+  </span>
+</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Georgia&size=22&duration=3000&pause=1000&color=F48FB1&center=true&vCenter=true&width=750&lines=Exploring+AI+%26+Emerging+Technologies+%F0%9F%8C%B8;Building+Intelligent+Systems+%F0%9F%A7%A0;Bridging+Electronics+and+Software+%F0%9F%92%BB;Learning+%2C+Researching+%26+Innovating+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=Georgia\&size=22\&duration=3000\&pause=1000\&color=F48FB1\&center=true\&vCenter=true\&width=750\&lines=Exploring+AI+%26+Emerging+Technologies+%F0%9F%8C%B8;Building+Intelligent+Systems+%F0%9F%A7%A0;Bridging+Electronics+and+Software+%F0%9F%92%BB;Learning+%2C+Researching+%26+Innovating+%E2%9C%A8)" />
-\</p>
-
+<p align="center">
+  Building Intelligent Systems 🧠
+  <br>
+  Bridging Electronics and Software 💻
+  <br>
+  Learning, Researching & Innovating ✨
+</p>
 ---
 
 ## 🎀 About Me
