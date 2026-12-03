@@ -1,16 +1,14 @@
 # 🌸 Hey, I'm Harshika Kasturi!
 
-### ECE Undergraduate | Aspiring Engineer | Technology Enthusiast
+### 🎀 ECE Undergraduate | Aspiring Engineer | Technology Enthusiast
 
-\<p align="center">
-&#x20; 🌸 Exploring AI & Emerging Technologies
-&#x20; \<br>
-&#x20; 🧠 Building Intelligent Systems
-&#x20; \<br>
-&#x20; 💻 Bridging Electronics and Software
-&#x20; \<br>
-&#x20; ✨ Learning, Researching & Innovating
-\</p>
+🌸 Exploring AI & Emerging Technologies
+
+🧠 Building Intelligent Systems
+
+💻 Bridging Electronics and Software
+
+✨ Learning, Researching & Innovating
 
 ---
 
@@ -206,12 +204,12 @@ I use GitHub to document my learning journey, maintain my projects and explore n
 
 ## 🌷 A Little Reminder
 
-\<p align="center">   \<i>"Great things are built one experiment, one idea and one line of code at a time."\</i>   \<br>\<br>   \<b>Keep Learning. Keep Experimenting. Keep Building. 💗\</b> \</p>
+*"Great things are built one experiment, one idea and one line of code at a time."*
+
+**Keep Learning. Keep Experimenting. Keep Building. 💗**
 
 ---
 
-\<p align="center">
-&#x20; ✨ Thanks for visiting my profile! ✨
-&#x20; \<br>
-&#x20; 🌸 Have a wonderful day! 🌸
-\</p>
+### ✨ Thanks for visiting my profile!
+
+🌸 Have a wonderful day! 🌸
