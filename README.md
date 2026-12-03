@@ -1,18 +1,17 @@
 # 🌸 Hey, I'm Harshika Kasturi!
 
-<h3 align="center">
-  <span style="color: #F48FB1;">
-    Exploring AI & Emerging Technologies 🌸
-  </span>
-</h3>
+### ECE Undergraduate | Aspiring Engineer | Technology Enthusiast
 
-<p align="center">
-  Building Intelligent Systems 🧠
-  <br>
-  Bridging Electronics and Software 💻
-  <br>
-  Learning, Researching & Innovating ✨
-</p>
+\<p align="center">
+&#x20; 🌸 Exploring AI & Emerging Technologies
+&#x20; \<br>
+&#x20; 🧠 Building Intelligent Systems
+&#x20; \<br>
+&#x20; 💻 Bridging Electronics and Software
+&#x20; \<br>
+&#x20; ✨ Learning, Researching & Innovating
+\</p>
+
 ---
 
 ## 🎀 About Me
@@ -53,42 +52,49 @@
 
 ### 👩🏻‍💻 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,python,java](https://skillicons.dev/icons?i=c,cpp,python,java)" />
-\</p>
+- C
+- C++
+- Python
+- Java
 
 ### 🤖 AI, ML & Data Science
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,opencv](https://skillicons.dev/icons?i=pytorch,tensorflow,opencv)" />
-\</p>
-
-- Machine Learning & Deep Learning
+- Machine Learning
+- Deep Learning
 - EEG Signal Processing
-- NumPy, Pandas & Matplotlib
+- NumPy
+- Pandas
+- Matplotlib
 - MNE-Python
 - Feature Engineering
 - Computer Vision
+- PyTorch
 
 ### 🌐 Web Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,supabase](https://skillicons.dev/icons?i=html,css,js,react,supabase)" />
-\</p>
+- HTML
+- CSS
+- JavaScript
+- React
+- Supabase
 
 ### 🔌 Embedded Systems & Hardware
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=arduino,raspberrypi,git,github,vscode](https://skillicons.dev/icons?i=arduino,raspberrypi,git,github,vscode)" />
-\</p>
-
-- Arduino & ESP32
+- Arduino
+- ESP32
 - Digital Electronics
 - KiCad
 - eSim
 - Sensor Interfacing
 - Fixed-Point Computation
 - Embedded C/C++
+
+### 🛠️ Development Tools
+
+- Git
+- GitHub
+- VS Code
+- MySQL
 
 ---
 
@@ -107,7 +113,7 @@ An EEG-based research project focused on identifying individual cognitive worklo
 - Exploring functional connectivity features such as PLV, MI and PTE.
 - Cognitive workload classification into Low, Medium and High levels.
 
-**Technologies:** Python, MNE-Python, NumPy, SciPy, Signal Processing, Machine Learning
+**Technologies:** Python, MNE-Python, NumPy, SciPy, Signal Processing, Machine Learning.
 
 ### 🛰️ 2. EdgeSat AI – Noise-Robust Onboard Satellite Scene Classification
 
@@ -122,7 +128,7 @@ An AI/ML project focused on developing lightweight and noise-robust deep-learnin
 - Grad-CAM-based model interpretability.
 - Exploring lightweight inference for resource-constrained satellite systems.
 
-**Technologies:** Python, PyTorch, CNN, Deep Learning, Computer Vision
+**Technologies:** Python, PyTorch, CNN, Deep Learning, Computer Vision.
 
 ### ⚡ 3. Low-Power EEG Neural Network Accelerator
 
@@ -135,7 +141,7 @@ A digital hardware design project exploring efficient neural-network inference u
 - Low-power hardware design considerations.
 - Exploring efficient neural-network computation.
 
-**Technologies:** Digital Design, Neural Networks, Fixed-Point Arithmetic, eSim
+**Technologies:** Digital Design, Neural Networks, Fixed-Point Arithmetic, eSim.
 
 ### 🦯 4. Smart Blind Stick – Assistive Navigation System
 
@@ -150,32 +156,29 @@ An embedded assistive technology project designed to improve obstacle awareness 
 - SOS emergency functionality.
 - ESP32-based embedded integration.
 
-**Technologies:** ESP32, Embedded C/C++, Ultrasonic Sensors, IR Sensors, IoT
+**Technologies:** ESP32, Embedded C/C++, Ultrasonic Sensors, IR Sensors, IoT.
 
 ---
 
 ## 📚 Currently Exploring
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-Exploring-F8A5C2?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Exploring-F8A5C2?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/C%2B%2B-Practicing-FFB6C1?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-Practicing-FFB6C1?style=for-the-badge\&logo=cplusplus\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/PyTorch-Learning-F4A6C1?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-Learning-F4A6C1?style=for-the-badge\&logo=pytorch\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Embedded_Systems-Building-E8A0BF?style=for-the-badge](https://img.shields.io/badge/Embedded_Systems-Building-E8A0BF?style=for-the-badge)" />
-\</p>
-
-- Deep Learning and Neural Networks.
-- Advanced EEG Signal Processing.
-- Data Structures and Algorithms.
-- Computer Vision and AI.
-- Digital Hardware Design.
-- LLMs and Generative AI.
-- Git, GitHub and Open Source.
+- 🐍 Python and its applications in AI and Machine Learning.
+- ⚙️ C++ and problem-solving.
+- 🧠 Deep Learning and Neural Networks.
+- 📊 Advanced EEG Signal Processing.
+- 🧮 Data Structures and Algorithms.
+- 👁️ Computer Vision and Artificial Intelligence.
+- 🔌 Digital Hardware Design.
+- 🤖 LLMs and Generative AI.
+- 🌱 Git, GitHub and Open-Source Contributions.
 
 ---
 
 ## 🎯 Research & Career Interests
 
 I'm particularly interested in exploring the intersection of electronics, computing and intelligent systems.
+
+Areas that I would love to explore further:
 
 - 🧠 Brain-Computer Interfaces and Neurotechnology.
 - 🤖 Artificial Intelligence and Machine Learning.
@@ -189,18 +192,26 @@ My long-term goal is to contribute to meaningful engineering research and develo
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Activity
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=harshikakasturi-k&show_icons=true&theme=rose_pine&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=harshikakasturi-k\&show_icons=true\&theme=rose_pine\&hide_border=true\&count_private=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=harshikakasturi-k&layout=compact&theme=rose_pine&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=harshikakasturi-k\&layout=compact\&theme=rose_pine\&hide_border=true)" /> \</p>
+I use GitHub to document my learning journey, maintain my projects and explore new technologies.
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=harshikakasturi-k&theme=rose-pine&hide_border=true](https://streak-stats.demolab.com?user=harshikakasturi-k\&theme=rose-pine\&hide_border=true)" /> \</p>
+- 💻 Working on personal and academic projects.
+- 🌱 Practicing programming and problem-solving.
+- 🔬 Exploring research-oriented projects.
+- 🤝 Interested in open-source collaboration.
+- 🚀 Continuously improving my development skills.
 
 ---
 
 ## 🌷 A Little Reminder
 
-\<p align="center">   \<i>"Great things are built one experiment, one idea and one line of code at a time."\</i>   \<br/>   \<b>Keep Learning. Keep Experimenting. Keep Building. 💗\</b> \</p>
+\<p align="center">   \<i>"Great things are built one experiment, one idea and one line of code at a time."\</i>   \<br>\<br>   \<b>Keep Learning. Keep Experimenting. Keep Building. 💗\</b> \</p>
 
 ---
 
-\<p align="center">   ✨ Thanks for visiting my profile! ✨   \<br/>   \<img src="[https://komarev.com/ghpvc/?username=harshikakasturi-k&color=F48FB1&style=flat-square&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=harshikakasturi-k\&color=F48FB1\&style=flat-square\&label=PROFILE+VIEWS)" /> \</p>
+\<p align="center">
+&#x20; ✨ Thanks for visiting my profile! ✨
+&#x20; \<br>
+&#x20; 🌸 Have a wonderful day! 🌸
+\</p>
