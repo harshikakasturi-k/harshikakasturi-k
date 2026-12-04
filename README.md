@@ -63,7 +63,7 @@
 - Matplotlib
 - MNE-Python
 - Feature Engineering
-- Computer Vision
+  
   
 
 ### 🌐 Web Development
