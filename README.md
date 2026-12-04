@@ -52,7 +52,7 @@
 - C
 - C++
 - Python
-- Java
+  
 
 ### 🤖 AI, ML & Data Science
 - Machine Learning
@@ -64,14 +64,12 @@
 - MNE-Python
 - Feature Engineering
 - Computer Vision
-- PyTorch
+  
 
 ### 🌐 Web Development
 - HTML
 - CSS
 - JavaScript
-- React
-- Supabase
 
 ### 🔌 Embedded Systems & Hardware
 - Arduino
@@ -87,7 +85,7 @@
 - Git
 - GitHub
 - VS Code
-- MySQL
+  
 
 ---
 
